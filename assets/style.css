@@ -140,7 +140,10 @@ table.data tbody th { font-weight: 500; }
   main, .foot { max-width: none; padding: 0; }
   a { color: var(--ink); text-decoration: none; }
   .hero { padding: 0 0 18pt; gap: 28pt; grid-template-columns: 1.05fr 1fr; }
-  .hero h1 { font-size: 48pt; }
+  .hero h1 { font-size: 42pt; margin-bottom: 12pt; }
+  .hero-fig img, .hero-fig figcaption { max-width: 2.7in; }
+  .work { padding-top: 8pt; }
+  .project { padding: 12pt 0; }
   .lede { font-size: 15pt; }
   .links a { padding: 4pt 8pt; font-size: 10pt; }
   .links li:first-child a { background: none; color: var(--ink); border-color: var(--ink); }
@@ -163,19 +166,31 @@ table.data tbody th { font-weight: 500; }
 }
 
 /* RPL photos and subsections */
-.photos.rpl { grid-template-columns: 0.62fr 1fr 1fr; align-items: start; }
-.photos.rpl img { aspect-ratio: auto; height: 240px; object-fit: cover; }
+.photos.rpl { grid-template-columns: 0.56fr 1fr; align-items: start; }
+.photos.rpl img { aspect-ratio: auto; height: 280px; object-fit: cover; }
+.photos.videos.two { grid-template-columns: 1fr 1fr; }
+.photos.videos.one { grid-template-columns: 1fr; }
+.vid video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--ink); border-radius: 2px; }
 .photos.wide img { aspect-ratio: 16 / 9; }
 .sub { font: 600 21px/1.2 var(--serif); margin: 36px 0 8px; }
 @media (max-width: 560px) {
-  .photos.rpl { grid-template-columns: 1fr; }
-  .photos.rpl img { height: auto; }
+  .photos.rpl, .photos.videos.two { grid-template-columns: 1fr; }
+  .photos.rpl img { height: auto; max-height: 420px; width: auto; max-width: 100%; }
 }
 @media print {
-  .photos.rpl img { height: 1.6in; }
+  .photos.rpl img { height: 1.45in; }
+  .rpl-media { display: grid; grid-template-columns: 1fr 1fr 0.55fr; gap: 6pt; margin-top: 10pt; align-items: start; }
+  .rpl-media > .photos { display: contents; }
+  .rpl-media figure { margin: 0; }
+  .rpl-media img { height: 1.3in !important; width: 100%; object-fit: cover; aspect-ratio: auto !important; }
+  .vid video { display: none; }
+  .vid img.print-only { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  span.print-only { display: inline; }
+  .photos.videos.one { grid-template-columns: 2in; margin-top: 6pt; }
+  .sub { margin-top: 8pt; }
   #rpl .photos.wide img { height: 1.5in; }
   #rpl .photos { margin-top: 10pt; }
-  .diagram img { max-height: 2.6in; margin: 0 auto; }
+  .diagram img { max-height: 2in; margin: 0 auto; }
   .sub { font-size: 14pt; margin-top: 14pt; }
   #rpl { break-inside: auto; }
   .photos.two img, .photos.three img { height: 1.75in; aspect-ratio: auto; }

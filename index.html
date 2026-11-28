@@ -71,16 +71,32 @@
       <img src="assets/recovery.svg" alt="Diagram of the dual-deployment sequence: drogue at apogee, main parachute released from its bag at low altitude, slow landing." width="760" height="400">
       <figcaption>Where my work sits in the recovery sequence: the release and inflation of the main at step 2.</figcaption>
     </figure>
+    <div class="rpl-media">
+    <div class="photos videos two">
+      <figure class="vid">
+        <video src="assets/video/rpl-ejection-test.mp4" poster="assets/video/rpl-ejection-test.jpg" muted loop playsinline controls preload="metadata" aria-label="Video of a ground ejection test: the charge fires and pushes the wrapped recovery bundle out of the rocket airframe"></video>
+        <img class="print-only" src="assets/video/rpl-ejection-test.jpg" alt="Video of a ground ejection test: the charge fires and pushes the wrapped recovery bundle out of the rocket airframe">
+        <figcaption>Ground ejection test: the charge pushes the recovery bundle out of the airframe<span class="print-only"> (video on the website)</span></figcaption>
+      </figure>
+      <figure class="vid">
+        <video src="assets/video/rpl-rigging-check.mp4" poster="assets/video/rpl-rigging-check.jpg" muted loop playsinline controls preload="metadata" aria-label="Video of the main parachute inflating in the field while the team checks the rigging system"></video>
+        <img class="print-only" src="assets/video/rpl-rigging-check.jpg" alt="Video of the main parachute inflating in the field while the team checks the rigging system">
+        <figcaption>Checking the parachute rigging system in the field: the main inflates<span class="print-only"> (video on the website)</span></figcaption>
+      </figure>
+    </div>
     <div class="photos rpl">
       <figure><img src="assets/img/rpl-shoulder-ring.jpg" alt="Grey 3D-printed shoulder ring extension, labeled Extension, bonded between the nose cone and the airframe of a test-bed vehicle" loading="lazy"><figcaption>The 3D-printed shoulder ring extension, installed</figcaption></figure>
-      <figure><img src="assets/img/rpl-ejection-test.jpg" alt="Ground ejection test: the wrapped parachute bundle lies on the ground where it was pushed out of the black rocket airframe" loading="lazy"><figcaption>Ground ejection test: the recovery bundle after it was pushed out of the airframe</figcaption></figure>
-      <figure><img src="assets/img/rpl-rigging-check.jpg" alt="Team members in the desert checking the parachute rigging system loaded in the back of an SUV" loading="lazy"><figcaption>Checking the parachute rigging system in the field</figcaption></figure>
+    </div>
     </div>
 
     <h4 class="sub">Propulsion team: Kiwi</h4>
     <p>I'm also on RPL's propulsion team. Kiwi is a solid rocket motor built to test a new propellant formulation, and I took part in its testing in the desert.</p>
-    <div class="photos wide two">
-      <figure><img src="assets/img/rpl-kiwi-site.jpg" alt="Desert test site with test towers in front of mountains, where Kiwi was tested" loading="lazy"><figcaption>Kiwi testing at the desert test site</figcaption></figure>
+    <div class="photos videos one">
+      <figure class="vid">
+        <video src="assets/video/rpl-kiwi-test.mp4" poster="assets/video/rpl-kiwi-test.jpg" muted loop playsinline controls preload="metadata" aria-label="Video of the Kiwi solid rocket motor test firing at a desert test site, raising a plume of dust"></video>
+        <img class="print-only" src="assets/video/rpl-kiwi-test.jpg" alt="Video of the Kiwi solid rocket motor test firing at a desert test site, raising a plume of dust">
+        <figcaption>Kiwi test firing at the desert test site<span class="print-only"> (video on the website)</span></figcaption>
+      </figure>
     </div>
   </div>
 </article>
@@ -242,5 +258,20 @@
   <p>Looking for aerospace internships. Email <a href="mailto:kabbofy@gmail.com">kabbofy@gmail.com</a> or find me on <a href="https://linkedin.com/in/fahatyousuf">LinkedIn</a>.</p>
 </footer>
 
+<script>
+// Play the test videos only while they are on screen; respect reduced motion.
+(function () {
+  var vids = document.querySelectorAll('figure.vid video');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (calm || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+      else e.target.pause();
+    });
+  }, { threshold: 0.35 });
+  vids.forEach(function (v) { io.observe(v); });
+})();
+</script>
 </body>
 </html>
