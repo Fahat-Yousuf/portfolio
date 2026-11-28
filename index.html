@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fahat Yousuf · Aerospace Engineering Portfolio</title>
+<meta name="description" content="Engineering portfolio of Fahat Yousuf, aerospace engineering student at USC: rocket recovery, nozzle design, RC aircraft, cleanroom fabrication, and electrical design.">
+<link rel="preload" href="assets/fonts/Bitter.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="bar">
+  <a class="bar-name" href="#top">Fahat Yousuf</a>
+  <nav aria-label="Main">
+    <a href="#work">Projects</a>
+    <a href="#more">More work</a>
+    <a href="#about">About</a>
+    <a href="resume.pdf">Resume</a>
+    <a href="portfolio.pdf" class="pdf">Portfolio PDF</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Fahat Yousuf</h1>
+    <p class="lede">Aerospace engineering student at USC. I learn by building: rocket recovery systems, nozzle design tools, RC aircraft, and cleanroom-fabricated devices.</p>
+    <p class="hero-meta">B.S. Aerospace Engineering, USC Viterbi, expected Dec 2028. Recovery engineer at the USC Rocket Propulsion Laboratory.</p>
+    <p class="print-only contact-line">fahat-yousuf.github.io/portfolio &nbsp;|&nbsp; kabbofy@gmail.com &nbsp;|&nbsp; linkedin.com/in/fahatyousuf</p>
+    <ul class="links">
+      <li><a href="mailto:kabbofy@gmail.com">kabbofy@gmail.com</a></li>
+      <li><a href="https://linkedin.com/in/fahatyousuf">LinkedIn</a></li>
+      <li><a href="resume.pdf">Resume (PDF)</a></li>
+      <li class="screen-only"><a href="portfolio.pdf">Portfolio (PDF)</a></li>
+    </ul>
+  </div>
+  <figure class="hero-fig">
+    <img src="assets/nozzle.svg" alt="A converging–diverging nozzle shaded by Mach number: blue and slow at the inlet, Mach 1 at the throat, orange at Mach 2.5 at the exit." width="740" height="710">
+    <figcaption>Ideal Mach number through the example nozzle from FlowLab, my nozzle design tool: 10 mm throat, 16.24 mm exit.</figcaption>
+  </figure>
+</section>
+
+<div id="work" class="work">
+<h2 class="section-title">Projects</h2>
+
+<!-- RPL -->
+<article class="project" id="rpl">
+  <div class="meta">
+    <h3>Rocket recovery and propulsion</h3>
+    <p class="role">Recovery Engineer, USC Rocket Propulsion Laboratory</p>
+    <p class="when">Aug 2026 – present</p>
+    <dl>
+      <dt>Recovery</dt><dd>Rigging, deployment bag, pyro release, ground testing</dd>
+      <dt>Propulsion</dt><dd>Kiwi solid motor test campaign</dd>
+      <dt>Tools</dt><dd>3D printing, structural bonding, in-house test fixtures</dd>
+    </dl>
+  </div>
+  <div class="body">
+    <p>RPL's rockets come home on a dual-deployment system: a small drogue parachute at apogee, then the main parachute close to the ground. I work on the part that has to go right for the main to open cleanly.</p>
+    <ul>
+      <li>Helped redesign the main parachute rigging and deployment bag so the main deploys more reliably and in a controlled way.</li>
+      <li>Assembled and integrated a pyro-actuated device that releases the deployment bag to start main deployment.</li>
+      <li>Tested the rigging and main parachute inflation on the ground with in-house test fixtures.</li>
+      <li>Fixed an undersized recovery bay on a test-bed vehicle by designing and bonding a 3D-printed nose cone shoulder ring extension.</li>
+    </ul>
+    <figure class="diagram">
+      <img src="assets/recovery.svg" alt="Diagram of the dual-deployment sequence: drogue at apogee, main parachute released from its bag at low altitude, slow landing." width="760" height="400">
+      <figcaption>Where my work sits in the recovery sequence: the release and inflation of the main at step 2.</figcaption>
+    </figure>
+    <div class="photos rpl">
+      <figure><img src="assets/img/rpl-shoulder-ring.jpg" alt="Grey 3D-printed shoulder ring extension, labeled Extension, bonded between the nose cone and the airframe of a test-bed vehicle" loading="lazy"><figcaption>The 3D-printed shoulder ring extension, installed</figcaption></figure>
+      <figure><img src="assets/img/rpl-ejection-test.jpg" alt="Ground ejection test: the wrapped parachute bundle lies on the ground where it was pushed out of the black rocket airframe" loading="lazy"><figcaption>Ground ejection test: the recovery bundle after it was pushed out of the airframe</figcaption></figure>
+    </div>
+
+    <h4 class="sub">Propulsion team: Kiwi</h4>
+    <p>I'm also on RPL's propulsion team. Kiwi is our solid rocket motor built to test a new propellant formulation, and I took part in its test campaign in the desert.</p>
+    <div class="photos wide two">
+      <figure><img src="assets/img/rpl-kiwi-loadout.jpg" alt="Team members in the desert beside an SUV loaded with an orange test stand frame" loading="lazy"><figcaption>Field test day</figcaption></figure>
+      <figure><img src="assets/img/rpl-kiwi-site.jpg" alt="Desert test site with launch and test towers in front of mountains" loading="lazy"><figcaption>The desert test site</figcaption></figure>
+    </div>
+  </div>
+</article>
+
+<!-- FlowLab -->
+<article class="project" id="flowlab">
+  <div class="meta">
+    <h3>FlowLab nozzle design tool</h3>
+    <p class="role">Co-developer, with a project partner</p>
+    <p class="when">2026</p>
+    <dl>
+      <dt>Built in</dt><dd>MATLAB, Python, JavaScript</dd>
+      <dt>Exports</dt><dd>STL and DXF for NX; 2-D domain and setup files for ANSYS Fluent</dd>
+    </dl>
+  </div>
+  <div class="body">
+    <p>FlowLab designs converging–diverging nozzles with quasi-one-dimensional gas dynamics. It began as a MATLAB calculator and grew into a web app and a Python package that run the same equations.</p>
+    <ul>
+      <li>Solves where a normal shock stands inside the nozzle for any back pressure, not just whether one sits at the exit. At 69.1 psia the example shock sits 46% along the diverging section and costs 26% of stagnation pressure.</li>
+      <li>Generates conical and 80% Rao bell contours. All 135 test bell designs produced a valid contour, and at Mach 3 the bell's diverging section is 23% shorter than a 15° cone.</li>
+      <li>Adds real-flow corrections next to the ideal answer: boundary-layer displacement, a throat discharge coefficient, divergence loss, and two separation criteria.</li>
+      <li>Runs design checks (separation, angles, Reynolds number, condensation, wall hoop stress), each with a suggested fix.</li>
+    </ul>
+    <table class="data">
+      <caption>Example nozzle at sea level (14.7 psia back pressure, 100 psia supply)</caption>
+      <thead><tr><th scope="col">Result</th><th scope="col">Ideal model</th><th scope="col">With corrections</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Mass flow</th><td>baseline</td><td>3.3% lower (C<sub>d</sub> 0.967)</td></tr>
+        <tr><th scope="row">Thrust</th><td>baseline</td><td>4.6% lower</td></tr>
+        <tr><th scope="row">Flow separation</th><td>attached</td><td>at 92% of diverging length (Schmucker); at the exit (Summerfield)</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Verified, not yet validated: the solver matches gas tables and the JavaScript and Python engines agree to about 10<sup>−15</sup>. Next is a cold-flow test of a printed nozzle with wall pressure taps to check the corrections against real data.</p>
+  </div>
+</article>
+
+<!-- F-22 -->
+<article class="project" id="f22">
+  <div class="meta">
+    <h3>F-22 RC aircraft</h3>
+    <p class="role">Personal project</p>
+    <dl>
+      <dt>Mass</dt><dd>800 g</dd>
+      <dt>Propulsion</dt><dd>2 × 40 mm electric ducted fans</dd>
+      <dt>Battery</dt><dd>4S, 1300 mAh</dd>
+      <dt>Radio</dt><dd>2.4 GHz receiver</dd>
+    </dl>
+  </div>
+  <div class="body">
+    <p>I modified an existing F-22 model and built it into a flying RC aircraft. I owned the modifications, 3D printing, assembly, propulsion and electronics integration, and testing, and flew it successfully.</p>
+    <p>The hard part was making the airframe, twin fans, and electronics fit and work together inside a scale fuselage.</p>
+    <div class="photos four">
+      <figure><img src="assets/img/f22-airframe.jpg" alt="Assembled F-22 model airframe from above" loading="lazy"><figcaption>Assembled airframe</figcaption></figure>
+      <figure><img src="assets/img/f22-printer.jpg" alt="F-22 model beside the 3D printer that printed its parts" loading="lazy"><figcaption>Beside the 3D printer</figcaption></figure>
+      <figure><img src="assets/img/f22-edf.jpg" alt="Twin electric ducted fans in the tail of the model" loading="lazy"><figcaption>Twin ducted fans</figcaption></figure>
+      <figure><img src="assets/img/f22-wiring.jpg" alt="Open fuselage showing battery, wiring and connectors" loading="lazy"><figcaption>Battery and wiring</figcaption></figure>
+    </div>
+  </div>
+</article>
+
+<!-- CHIPS -->
+<article class="project" id="chips">
+  <div class="meta">
+    <h3>Neural probe fabrication</h3>
+    <p class="role">CHIPS Semiconductor Technician Fellow, USC</p>
+    <p class="when">Apr – May 2026</p>
+    <dl>
+      <dt>Cleanroom</dt><dd>52+ hours</dd>
+      <dt>Tools</dt><dd>Profilometer, ellipsometer, SEM, optical microscope</dd>
+    </dl>
+  </div>
+  <div class="body">
+    <p>Working with USC engineers, I performed photolithography, transferred patterns onto silicon, and helped fabricate silicon neural probes. I measured results with inspection and metrology tools and worked with the engineers to refine the process and cut material waste.</p>
+    <div class="photos five">
+      <figure><img src="assets/img/cleanroom.jpg" alt="Inside the yellow-lit cleanroom" loading="lazy"><figcaption>Inside the cleanroom</figcaption></figure>
+      <figure><img src="assets/img/cleanroom-ppe.jpg" alt="Fahat in full cleanroom protective gear" loading="lazy"><figcaption>Cleanroom gear</figcaption></figure>
+      <figure><img src="assets/img/wet-bench.jpg" alt="Working at a wet bench" loading="lazy"><figcaption>At the wet bench</figcaption></figure>
+      <figure><img src="assets/img/wafer-pattern.jpg" alt="Patterned silicon wafer on a process sheet" loading="lazy"><figcaption>Patterned wafer</figcaption></figure>
+      <figure><img src="assets/img/wafer-carrier.jpg" alt="Wafer held in a protective carrier" loading="lazy"><figcaption>Wafer in its carrier</figcaption></figure>
+    </div>
+  </div>
+</article>
+
+<!-- Caltrans -->
+<article class="project" id="caltrans">
+  <div class="meta">
+    <h3>Freeway electrical design</h3>
+    <p class="role">Student Assistant, Caltrans District 7</p>
+    <p class="when">Summer 2026</p>
+    <dl>
+      <dt>Tools</dt><dd>MicroStation, Caltrans design manuals, Standard Plans</dd>
+    </dl>
+  </div>
+  <div class="body">
+    <p>I supported electrical design for freeway and intersection Intelligent Transportation Systems projects: conduit routing, pull box spacing, loop detector placement, and electrical layouts in MicroStation. The work included plans connected to transportation planning for the LA28 Olympic and Paralympic Games.</p>
+    <p>It taught me to apply design standards to real drawings and to see how those drawings become equipment in the field.</p>
+    <div class="photos two">
+      <figure><img src="assets/img/caltrans-microstation.jpg" alt="Fahat at a workstation with MicroStation electrical drawings on screen" loading="lazy"><figcaption>Electrical design in MicroStation</figcaption></figure>
+      <figure><img src="assets/img/caltrans-cms.jpg" alt="Changeable message sign demonstration in a warehouse" loading="lazy"><figcaption>Changeable message sign demonstration</figcaption></figure>
+    </div>
+  </div>
+</article>
+
+<!-- HACKMESA -->
+<article class="project" id="hackmesa">
+  <div class="meta">
+    <h3>HACKMESA</h3>
+    <p class="role">Co-founder and Director of Operations</p>
+    <p class="when">2025 – 2026</p>
+    <dl>
+      <dt>Reach</dt><dd>9 to 23 community colleges</dd>
+      <dt>Led</dt><dd>Logistics, social media, and outreach teams</dd>
+    </dl>
+  </div>
+  <div class="body">
+    <p>I co-founded HACKMESA, a hackathon for community college students, and helped build it from nothing. It started with the 9 colleges of the Los Angeles Community College District and grew to 23 community colleges across California.</p>
+    <p>As Director of Operations I led three teams and worked on everything from early planning to running the event.</p>
+    <div class="photos three">
+      <figure><img src="assets/img/hackmesa-podium.jpg" alt="Fahat speaking at the podium" loading="lazy"><figcaption>At the podium</figcaption></figure>
+      <figure><img src="assets/img/hackmesa-stage.jpg" alt="Organizers on stage during the event" loading="lazy"><figcaption>On stage</figcaption></figure>
+      <figure><img src="assets/img/hackmesa-team.jpg" alt="The HACKMESA organizing team at the podium" loading="lazy"><figcaption>With the organizing team</figcaption></figure>
+    </div>
+  </div>
+</article>
+</div>
+
+<section id="more" class="more">
+  <h2 class="section-title">More work</h2>
+  <dl class="more-list">
+    <div><dt>Autonomous drone</dt><dd>In progress: a drone that lands itself, with a custom ground control interface.</dd></div>
+    <div><dt>DataNexus, NASA JPL Emerging Technology Bootcamp</dt><dd>Designed the user interface for an LLM-assisted discovery tool built with my team, The JPliens.</dd></div>
+    <div><dt>VoiceBridge, HackSC</dt><dd>First-place team project. I led UX and UI design and edited the presentation video.</dd></div>
+    <div><dt>MakerSpace Lab Assistant, Los Angeles City College</dt><dd>Helped students, faculty, and project teams use 3D printers, fabrication tools, and electronics; ran daily lab operations and troubleshooting. Jan – Jun 2026.</dd></div>
+    <div><dt>Peer Mentor, USC MESA University Program</dt><dd>Connect STEM students with academic resources, internships, and professional development, and lead outreach workshops. Aug 2026 – present.</dd></div>
+    <div><dt>IoT health monitoring, ARCS Lab, Cal State LA</dt><dd>Designed a sensor-to-dashboard monitoring system for diabetes patients and presented it in a research poster. Summer 2025.</dd></div>
+  </dl>
+</section>
+
+<section id="about" class="about">
+  <div>
+    <h2 class="section-title">About</h2>
+    <p>I moved from Bangladesh to the United States and started college at Los Angeles City College, where I earned an associate degree in aerospace engineering and computer science before transferring to USC. I like work that ends in something real: an aircraft that flies, a device that comes out of a cleanroom, or a student's first successful build.</p>
+    <p>Outside class I've served as SHPE chapter Vice President and ASG Executive of Finance at LACC. I'm a PepsiCo Foundation NextStep Scholar and a USC Norman Topping Scholar.</p>
+  </div>
+  <div class="toolkit">
+    <h3>Toolkit</h3>
+    <dl>
+      <dt>Design and CAD</dt><dd>SolidWorks, Siemens NX, Onshape, FreeCAD, MicroStation, LTspice, Figma</dd>
+      <dt>Programming</dt><dd>Python, MATLAB, JavaScript</dd>
+      <dt>Fabrication and lab</dt><dd>3D printing, electronics, photolithography, wafer fabrication, metrology</dd>
+      <dt>Languages</dt><dd>English, Bangla</dd>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Looking for aerospace internships. Email <a href="mailto:kabbofy@gmail.com">kabbofy@gmail.com</a> or find me on <a href="https://linkedin.com/in/fahatyousuf">LinkedIn</a>.</p>
+</footer>
+
+</body>
+</html>
