@@ -163,8 +163,8 @@ table.data tbody th { font-weight: 500; }
 }
 
 /* RPL photos and subsections */
-.photos.rpl { grid-template-columns: 0.75fr 1.33fr; align-items: start; }
-.photos.rpl img { aspect-ratio: auto; height: 300px; object-fit: cover; }
+.photos.rpl { grid-template-columns: 0.62fr 1fr 1fr; align-items: start; }
+.photos.rpl img { aspect-ratio: auto; height: 240px; object-fit: cover; }
 .photos.wide img { aspect-ratio: 16 / 9; }
 .sub { font: 600 21px/1.2 var(--serif); margin: 36px 0 8px; }
 @media (max-width: 560px) {
@@ -172,7 +172,10 @@ table.data tbody th { font-weight: 500; }
   .photos.rpl img { height: auto; }
 }
 @media print {
-  .photos.rpl img { height: 2.3in; }
+  .photos.rpl img { height: 1.6in; }
+  #rpl .photos.wide img { height: 1.5in; }
+  #rpl .photos { margin-top: 10pt; }
+  .diagram img { max-height: 2.6in; margin: 0 auto; }
   .sub { font-size: 14pt; margin-top: 14pt; }
   #rpl { break-inside: auto; }
   .photos.two img, .photos.three img { height: 1.75in; aspect-ratio: auto; }
