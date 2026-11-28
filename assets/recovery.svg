@@ -15,8 +15,9 @@
     <path d="M-16,-34 Q0,-52 16,-34 Z" fill="#2c5da8"/>
     <line x1="-16" y1="-34" x2="0" y2="-8" stroke="#2c5da8"/><line x1="16" y1="-34" x2="0" y2="-8" stroke="#2c5da8"/>
   </g>
-  <text x="272" y="34" font-size="17" font-weight="600" fill="#15202b">1  Apogee: drogue out</text>
-  <text x="272" y="54" font-size="15" fill="#5c6b79">Small chute keeps the fall fast and stable</text>
+  <text x="292" y="26" font-size="17" font-weight="600" fill="#15202b">1  Apogee: nose cone off, drogue out</text>
+  <text x="292" y="45" font-size="15" fill="#5c6b79">Small chute keeps the fall fast and stable;</text>
+  <text x="292" y="63" font-size="15" fill="#5c6b79">deployment bag stays out of the load path</text>
   <!-- event 2 main -->
   <circle cx="420" cy="230" r="7" fill="#e4572e"/>
   <g transform="translate(420 230)">
@@ -24,8 +25,9 @@
     <line x1="-34" y1="-40" x2="0" y2="-8" stroke="#e4572e"/><line x1="34" y1="-40" x2="0" y2="-8" stroke="#e4572e"/><line x1="0" y1="-60" x2="0" y2="-8" stroke="#e4572e"/>
   </g>
   <text x="470" y="186" font-size="17" font-weight="600" fill="#15202b">2  Main deploys at low altitude</text>
-  <text x="470" y="206" font-size="15" fill="#5c6b79">Pyro release frees the deployment bag;</text>
-  <text x="470" y="224" font-size="15" fill="#5c6b79">rigging controls how the main inflates</text>
+  <text x="470" y="206" font-size="15" fill="#5c6b79">Pyro release frees the deployment bag,</text>
+  <text x="470" y="224" font-size="15" fill="#5c6b79">which is pulled off the main so it</text>
+  <text x="470" y="242" font-size="15" fill="#5c6b79">inflates in a controlled way</text>
   <!-- event 3 landing -->
   <circle cx="620" cy="356" r="7" fill="#15202b"/>
   <text x="640" y="340" font-size="17" font-weight="600" fill="#15202b">3  Slow landing</text>
