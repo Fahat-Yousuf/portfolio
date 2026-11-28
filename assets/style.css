@@ -90,7 +90,7 @@ table.data tbody th { font-weight: 500; }
 .photos.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .photos.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .photos.two { grid-template-columns: 1fr 1fr; }
-.photos figure { margin: 0; }
+.photos figure { margin: 0; min-width: 0; }
 .photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 2px; }
 .photos.two img { aspect-ratio: 4 / 3; }
 
@@ -168,13 +168,13 @@ table.data tbody th { font-weight: 500; }
 /* RPL photos and subsections */
 .photos.rpl { grid-template-columns: 0.56fr 1fr; align-items: start; }
 .photos.rpl img { aspect-ratio: auto; height: 280px; object-fit: cover; }
-.photos.videos.two { grid-template-columns: 1fr 1fr; }
-.photos.videos.one { grid-template-columns: 1fr; }
-.vid video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--ink); border-radius: 2px; }
+.photos.videos.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.photos.videos.one { grid-template-columns: minmax(0, 1fr); }
+.vid video { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--ink); border-radius: 2px; }
 .photos.wide img { aspect-ratio: 16 / 9; }
 .sub { font: 600 21px/1.2 var(--serif); margin: 36px 0 8px; }
 @media (max-width: 560px) {
-  .photos.rpl, .photos.videos.two { grid-template-columns: 1fr; }
+  .photos.rpl, .photos.videos.two { grid-template-columns: minmax(0, 1fr); }
   .photos.rpl img { height: auto; max-height: 420px; width: auto; max-width: 100%; }
 }
 @media print {
