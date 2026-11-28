@@ -6,7 +6,7 @@
 <title>Fahat Yousuf · Aerospace Engineering Portfolio</title>
 <meta name="description" content="Engineering portfolio of Fahat Yousuf, aerospace engineering student at USC: rocket recovery, nozzle design, RC aircraft, cleanroom fabrication, and electrical design.">
 <link rel="preload" href="assets/fonts/Bitter.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=7">
 </head>
 <body>
 
@@ -108,15 +108,23 @@
 <article class="project" id="flowlab">
   <div class="meta">
     <h3>FlowLab nozzle design tool</h3>
-    <p class="role">Co-developer, with a project partner</p>
+    <p class="role">Co-developer, with Jamie Miller</p>
     <p class="when">2026</p>
     <dl>
       <dt>Built in</dt><dd>MATLAB, Python, JavaScript</dd>
       <dt>Exports</dt><dd>STL and DXF for NX; 2-D domain and setup files for ANSYS Fluent</dd>
     </dl>
+    <p class="proj-links"><a href="https://fahat-yousuf.github.io/FlowLab/">Open the live app</a><br><a href="https://github.com/Fahat-Yousuf/FlowLab">Source code on GitHub</a></p>
   </div>
   <div class="body">
     <p>FlowLab designs converging–diverging nozzles with quasi-one-dimensional gas dynamics. It began as a MATLAB calculator and grew into a web app and a Python package that run the same equations.</p>
+    <div class="photos videos one">
+      <figure class="vid">
+        <video src="assets/video/flowlab-regimes.mp4" poster="assets/video/flowlab-regimes.jpg" muted loop playsinline controls preload="metadata" aria-label="Screen recording of FlowLab's Simulate tab stepping the back pressure from unchoked flow, through a normal shock moving down the nozzle, to over-, ideally and underexpanded flow"></video>
+        <img class="print-only" src="assets/video/flowlab-regimes.jpg" alt="FlowLab Simulate tab with a normal shock standing in the diverging section">
+        <figcaption>The Simulate tab: lowering the back pressure walks a normal shock down the nozzle until the flow is fully supersonic<span class="print-only"> (video on the website)</span></figcaption>
+      </figure>
+    </div>
     <ul>
       <li>Solves where a normal shock stands inside the nozzle for any back pressure, not just whether one sits at the exit. At 69.1 psia the example shock sits 46% along the diverging section and costs 26% of stagnation pressure.</li>
       <li>Generates conical and 80% Rao bell contours. All 135 test bell designs produced a valid contour, and at Mach 3 the bell's diverging section is 23% shorter than a 15° cone.</li>
@@ -133,6 +141,12 @@
       </tbody>
     </table>
     <p class="note">Verified, not yet validated: the solver matches gas tables and the JavaScript and Python engines agree to about 10<sup>−15</sup>. Next is a cold-flow test of a printed nozzle with wall pressure taps to check the corrections against real data.</p>
+    <div class="photos shots">
+
+      <figure><a href="assets/img/flowlab-compare.jpg"><img src="assets/img/flowlab-compare.jpg" alt="FlowLab Compare tab: table of ideal versus realistic results with wall pressure and Mach plots" loading="lazy"></a><figcaption>Compare: ideal model next to the realistic one</figcaption></figure>
+      <figure><a href="assets/img/flowlab-design.jpg"><img src="assets/img/flowlab-design.jpg" alt="FlowLab Design tab: bell nozzle key numbers and a dimensioned half-section drawing" loading="lazy"></a><figcaption>Design: dimensioned half-section and key numbers</figcaption></figure>
+      <figure><a href="assets/img/flowlab-checks.jpg"><img src="assets/img/flowlab-checks.jpg" alt="FlowLab Check and fix tab: a separation warning with a suggested fix and passed checks" loading="lazy"></a><figcaption>Check &amp; fix: a separation warning with a one-click fix</figcaption></figure>
+    </div>
   </div>
 </article>
 

@@ -200,3 +200,18 @@ table.data tbody th { font-weight: 500; }
   .about { grid-template-columns: 1.3fr 1fr; gap: 24pt; }
   .toolkit { margin-top: 30pt; padding: 12pt 14pt; }
 }
+
+/* FlowLab links and app screenshots */
+.proj-links { margin: 18px 0 0; font-size: 15px; line-height: 1.8; }
+.proj-links a { font-weight: 500; }
+.photos.shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.photos.shots figure:first-child { grid-column: 1 / -1; }
+.photos.shots img { aspect-ratio: 1154 / 684; object-fit: cover; object-position: left top; border: 1px solid var(--rule); }
+@media print {
+  .proj-links a::after { content: ""; }
+  .photos.shots { grid-template-columns: repeat(3, 1fr); }
+  .photos.shots figure:first-child { grid-column: auto; }
+  .photos.shots img { height: 1.25in; aspect-ratio: auto; }
+  #flowlab .photos.videos.one { grid-template-columns: 3.2in; }
+}
+#flowlab .vid video { aspect-ratio: 1192 / 640; object-fit: contain; }
